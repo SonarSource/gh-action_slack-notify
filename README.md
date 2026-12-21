@@ -14,7 +14,7 @@ This action is designed to be called in a GitHub Workflow triggered by a check-s
 
 The action accepts the following inputs:
 
-- `slackChannel`: The Slack channel to which the notification will be sent. This input is required.
+- `slackChannel`: The Slack channel ID (recommended, for example `C0123456789`) or channel name to which the notification will be sent. A channel ID does not change when the channel is renamed. This input is required.
 
 ## Requirements
 
@@ -51,7 +51,7 @@ jobs:
           GITHUB_TOKEN: ${{ github.token }}
         uses: SonarSource/gh-action_slack-notify@1.0.0
         with:
-          slackChannel: channel_name
+          slackChannel: C0123456789 # channel_name
 ```
 
 ## Recommended Alternative

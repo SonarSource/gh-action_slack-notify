@@ -4,7 +4,7 @@ description: 'GitHub Action to send Slack notifications for failed GitHub Checks
 inputs:
   slackChannel:
     type: string
-    description: Name of the slack channel where the notifications are to be sent.
+    description: Slack channel ID (recommended, for example `C0123456789`) or channel name. A channel ID does not change when the channel is renamed.
     default: build
     required: true
 runs:
